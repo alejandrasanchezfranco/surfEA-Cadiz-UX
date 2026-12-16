@@ -2,7 +2,7 @@
 
 Aplicación móvil de alquiler por horas de material de Stand Up Paddle (SUP) en Cala Chica, Cádiz. Bajo el lema «Vive el mar a tu ritmo», permite comprobar en tiempo real el viento de Levante y las tablas libres (stock de 8), reservar sin colas, aceptar las normas de seguridad y recoger el equipo con código QR.
 
-🎨 **[Ver prototipo interactivo en Figma](https://www.figma.com/design/9Snl95GbCBOxPTHnp8iByi/De-Cero--H%C3%A9roe?node-id=0-1)** · 📄 Memoria completa del proyecto en `memoria-surfea-cadiz.pdf`
+🎨 **[Ver prototipo interactivo en Figma](https://www.figma.com/proto/9Snl95GbCBOxPTHnp8iByi/De-Cero--H%C3%A9roe?node-id=0-1&t=7HXdcN5ngqSVaj5z-1)** · 📄 Memoria completa del proyecto en `memoria-surfea-cadiz.pdf`
 
 Proyecto «De Cero a Héroe» de 2º DAM (noviembre 2026): del concepto y los casos de uso al prototipo funcional, aún sin código.
 
